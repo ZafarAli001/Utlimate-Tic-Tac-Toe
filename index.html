@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Zafar Ali">
+    <meta name="description" content="Ultimate Tic Tac Toe Game - A modern, interactive game with beautiful UI and smooth animations.">
+    <title>Ultimate Tic Tac Toe - Created by Zafar Ali</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+    
+    <!-- Header -->
+    <header class="header">
+        <h1>⚡ TIC TAC TOE ⚡</h1>
+        <p class="subtitle">The Ultimate Game</p>
+    </header>
+
+    <!-- Player Setup -->
+    <div class="setup-container">
+        <div class="setup">
+            <input type="text" id="player1Name" placeholder="Player 1 (X)" value="Player 1" maxlength="15">
+            <input type="text" id="player2Name" placeholder="Player 2 (O)" value="Player 2" maxlength="15">
+            <button id="setNamesBtn">APPLY NAMES</button>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Left Panel - Score -->
+        <div class="left-panel">
+            <div class="score-card player1-card">
+                <div class="player-badge">X</div>
+                <h3 id="player1Score">Player 1: 0</h3>
+                <p id="player1NameDisplay">Player 1</p>
+            </div>
+
+            <div class="vs-badge">VS</div>
+
+            <div class="score-card player2-card">
+                <div class="player-badge">O</div>
+                <h3 id="player2Score">Player 2: 0</h3>
+                <p id="player2NameDisplay">Player 2</p>
+            </div>
+
+            <div class="draw-card">
+                <h3>DRAWS</h3>
+                <p id="drawScore">0</p>
+            </div>
+        </div>
+
+        <!-- Center - Game Board -->
+        <div class="center-panel">
+            <!-- Current Turn -->
+            <div class="turn-display">
+                <p>Current Turn:</p>
+                <div class="player-indicator">
+                    <span class="indicator" id="currentPlayerDisplay">Player 1 (X)</span>
+                </div>
+            </div>
+
+            <!-- Game Board -->
+            <div class="game-board">
+                <div class="board-row">
+                    <div class="board-cell" data-index="0"></div>
+                    <div class="board-cell" data-index="1"></div>
+                    <div class="board-cell" data-index="2"></div>
+                </div>
+                <div class="board-row">
+                    <div class="board-cell" data-index="3"></div>
+                    <div class="board-cell" data-index="4"></div>
+                    <div class="board-cell" data-index="5"></div>
+                </div>
+                <div class="board-row">
+                    <div class="board-cell" data-index="6"></div>
+                    <div class="board-cell" data-index="7"></div>
+                    <div class="board-cell" data-index="8"></div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+                <button id="refreshBtn" class="btn-primary">NEW GAME</button>
+                <label class="checkbox-label">
+                    <input type="checkbox" id="autoRefresh">
+                    <span>Auto Play</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Right Panel - Empty (for balance) -->
+        <div class="right-panel">
+            <div class="stats-info">
+                <h4>Pro Tips</h4>
+                <ul>
+                    <li>Control the center</li>
+                    <li>Block your opponent</li>
+                    <li>Plan ahead</li>
+                    <li>Have fun!</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Over Modal -->
+    <div class="modal" id="gameModal">
+        <div class="modal-content">
+            <h2 id="modalTitle">Game Over!</h2>
+            <p id="modalMessage">Winner announced</p>
+            <div class="modal-buttons">
+                <button class="btn-modal" id="modalBtn">CONTINUE</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-line-1">
+            &copy; 2026 <strong>Ultimate Tic Tac Toe</strong> | Created by <strong>Zafar Ali</strong>
+        </div>
+        <div class="footer-line-2"> 
+            <a href="https://github.com/ZafarAli001" target="_blank" class="footer-link">🔗 GitHub</a>
+            <a href="https://www.linkedin.com/in/zafar-ali-20770b316/" target="_blank" class="footer-link">💼 LinkedIn</a>
+            <a href="mailto:alizafar6232@gmail.com" class="footer-link">✉️ Email</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
